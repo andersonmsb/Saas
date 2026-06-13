@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  /* Adiciona cursor: pointer para todos os elementos interativos */
+  button,
+  a,
+  input[type="submit"],
+  input[type="button"],
+  input[type="reset"],
+  select,
+  label[for],
+  [role="button"],
+  .cursor-pointer {
+    cursor: pointer;
+  }
+
+  /* Garante que elementos desabilitados não tenham o cursor pointer */
+  button:disabled,
+  input:disabled,
+  [disabled] {
+    cursor: default;
+  }
+}
